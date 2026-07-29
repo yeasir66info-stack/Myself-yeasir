@@ -1,0 +1,22 @@
+.blog{
+    background-color: rgb(200, 219, 219);
+    width: 500px;
+    margin: 50px;
+    box-shadow: 20px 20px 50px black;
+}
+
+#header{
+    background-image:url(yeasir.jpg) ;
+    background-repeat: no-repeat;
+    background-position: top center;
+    /* background-size: cover; */
+    height: 1200px ;
+}
+
+#header{
+
+    background-color: rgb(78, 166, 51);
+    /* height: 300px; */
+    text-align: center;
+}
+
